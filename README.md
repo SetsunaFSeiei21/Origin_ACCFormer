@@ -8,7 +8,7 @@ This code is provided **"as-is"** strictly for reproducibility purposes. It is t
 **We do not actively maintain or provide support for this version.**
 
 If you want to build upon our work, or if you are looking for a cleaned, refactored, and enhanced version of this framework (which features fairer baselines and better modularity), please visit our Main Repository:
-👉 **https://github.com/SetsunaFSeiei21/ACCFormer**
+👉 **https://github.com/SetsunaFSeiei21/ACCFormer_CR**
 
 ## 🔒 Data Availability Statement (Commercial NDA)
 
