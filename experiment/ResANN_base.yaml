@@ -1,0 +1,16 @@
+model_params:
+  input_dim: 61 # 83 two-stage 10 # 55 two-stage 6 # 37 5t 6
+  hidden_dim: 512
+  output_dim: 5
+  dropout: 0.1
+  num_res_blocks: 1
+  freeze_direction: 1
+  freeze_layers: 1
+training_params:
+  learning_rate: 3e-4
+  batch_size: 128
+  num_epochs: 100
+  weight_decay: 1e-5
+  lr_decay_step: 20
+  k_fold: 5
+  alpha: 0.5
